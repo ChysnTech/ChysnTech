@@ -3,7 +3,7 @@
 - I love C++.I write free software.
 - 我是中国人，我爱中国。
 ## The content I study:
-- C++,FXTUI,QT......
+- C++,FXTUI......
 
 ## Contact Information:
 - Email: chysntech@outlook.com / 3140696291@qq.com
