@@ -1,9 +1,9 @@
 # Hello, I'm ChysnTech
-- I'm a GNU/Linux enthusiast.I use Arch Linux.
+- I'm a GNU/Linux enthusiast.I use Fedora Linux.
 - I love C++.I write free software.
 - 我是中国人，我爱中国。
 ## The content I study:
-- C++,FXTUI......
+- C++......
 
 ## Contact Information:
 - Email: chysntech@outlook.com / 3140696291@qq.com
